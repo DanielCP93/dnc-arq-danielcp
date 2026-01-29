@@ -1,0 +1,40 @@
+.text-section {
+    column-gap: 97px;
+    margin: 160px auto;
+}
+
+.text-section-text {
+    flex: 1;
+}
+
+.text-section-text h2 {
+    font-size: 50px;
+}
+
+.text-section-text p {
+    font-size: 25px;
+}
+
+/* TABLET RESPONSIVENESS */
+@media (max-width: 768px) {
+    .text-section {
+        column-gap: 40px;
+    }
+}
+
+/* MOBILE RESPONSIVENESS */
+@media (max-width: 425px) {
+    .text-section {
+        margin: 100px auto;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .text-section-text h2 {
+        font-size: 40px;
+    }
+
+    .text-section-text p {
+        font-size: 20px;
+    }
+}
